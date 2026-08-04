@@ -8,13 +8,48 @@
       content="M. Praveen - Full Stack Developer, Java Developer and DSA Enthusiast portfolio."
     />
     <title>M.PRAVEEN | Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Mukta+Malar:wght@500;600;700;800&family=Noto+Serif+Tamil:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Top Scroll Progress Indicator -->
+    <div class="scroll-progress-bar" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="gradient-mesh"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="glow-ring glow-ring-1"></div>
+      <div class="glow-ring glow-ring-2"></div>
+      <div class="glow-ring glow-ring-3"></div>
+      <div class="particles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
     <header class="site-header">
       <a class="brand" href="#home">M.PRAVEEN</a>
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#home">Home</a>
+        <a href="#home" class="active">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -49,6 +84,7 @@
               <a
                 href="https://drive.google.com/file/d/1hkOaUX6qrt2qpOUjXFzqeyj5eW2bYZAU/view?usp=drivesdk"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="btn btn-secondary"
               >
                 My Resume
@@ -63,6 +99,23 @@
           </div>
 
           <div class="profile-stage fade-up delay-1">
+            <!-- Floating Technology Badges -->
+            <div class="floating-tech-badge tech-badge-1" aria-hidden="true">
+              <span class="badge-icon">☕</span> Java
+            </div>
+            <div class="floating-tech-badge tech-badge-2" aria-hidden="true">
+              <span class="badge-icon">⚡</span> Spring Boot
+            </div>
+            <div class="floating-tech-badge tech-badge-3" aria-hidden="true">
+              <span class="badge-icon">⚛️</span> React
+            </div>
+            <div class="floating-tech-badge tech-badge-4" aria-hidden="true">
+              <span class="badge-icon">🧩</span> DSA
+            </div>
+            <div class="floating-tech-badge tech-badge-5" aria-hidden="true">
+              <span class="badge-icon">🗄️</span> MySQL
+            </div>
+
             <div class="profile-orbit">
               <img src="portfolio.png" alt="M. Praveen" class="profile-img" />
 
@@ -74,7 +127,7 @@
                   <span><strong>4</strong>Projects</span>
                   <span><strong>Java</strong>Core Skill</span>
                   <span><strong>DSA</strong>Intermediate</span>
-                  <span><strong>WebApllication</strong>Practice</span>
+                  <span><strong>WebApplication</strong>Practice</span>
                 </div>
               </div>
             </div>
@@ -144,32 +197,36 @@
           <div class="skills-grid">
             <article class="skill-card fade-up">
               <h3>Programming Languages</h3>
-              <div class="skill-row"><span>Java</span><strong>85%</strong></div>
-              <div class="progress"><span style="width: 85%"></span></div>
+              <div class="skill-row"><span>Java</span><strong class="counter-num" data-target="85">0%</strong></div>
+              <div class="progress"><span style="width: 0%" data-progress="85%"></span></div>
             </article>
 
             <article class="skill-card fade-up delay-1">
               <h3>Frontend</h3>
-              <div class="skill-row"><span>HTML</span><strong>90%</strong></div>
-              <div class="progress"><span style="width: 90%"></span></div>
-              <div class="skill-row"><span>JS</span><strong>70%</strong></div>
-              <div class="progress"><span style="width: 70%"></span></div>
-              <div class="skill-row"><span>CSS</span><strong>84%</strong></div>
-              <div class="progress"><span style="width: 84%"></span></div>
+              <div class="skill-row"><span>HTML</span><strong class="counter-num" data-target="90">0%</strong></div>
+              <div class="progress"><span style="width: 0%" data-progress="90%"></span></div>
+              <div class="skill-row"><span>JS</span><strong class="counter-num" data-target="70">0%</strong></div>
+              <div class="progress"><span style="width: 0%" data-progress="70%"></span></div>
+              <div class="skill-row"><span>CSS</span><strong class="counter-num" data-target="84">0%</strong></div>
+              <div class="progress"><span style="width: 0%" data-progress="84%"></span></div>
+              <div class="skill-row">
+                <span>React</span><strong class="counter-num" data-target="64">0%</strong>
+              </div>
+              <div class="progress"><span style="width: 0%" data-progress="64%"></span></div>
             </article>
 
             <article class="skill-card fade-up delay-2">
               <h3>Database</h3>
               <div class="skill-row">
-                <span>MySQL</span><strong>76%</strong>
+                <span>MySQL</span><strong class="counter-num" data-target="76">0%</strong>
               </div>
-              <div class="progress"><span style="width: 76%"></span></div>
+              <div class="progress"><span style="width: 0%" data-progress="76%"></span></div>
               <div class="skill-row">
-                <span>Springboot</span><strong>66%</strong>
+                <span>Springboot</span><strong class="counter-num" data-target="66">0%</strong>
               </div>
-              <div class="progress"><span style="width: 66%"></span></div>
-              <div class="skill-row"><span>JDBC</span><strong>66%</strong></div>
-              <div class="progress"><span style="width: 80%"></span></div>
+              <div class="progress"><span style="width: 0%" data-progress="66%"></span></div>
+              <div class="skill-row"><span>JDBC</span><strong class="counter-num" data-target="80">0%</strong></div>
+              <div class="progress"><span style="width: 0%" data-progress="80%"></span></div>
             </article>
 
             <article class="skill-card fade-up">
@@ -191,7 +248,7 @@
                 <span>Git</span>
                 <span>GitHub</span>
                 <span>VS Code</span>
-                <span>Inteij</span>
+                <span>IntelliJ</span>
                 <span>Postman</span>
                 <span>AI Tools</span>
               </div>
@@ -218,26 +275,25 @@
             <input type="radio" name="project" id="project-4" />
 
             <div class="gallery-stage">
-              <article class="project-card card-1">
-                <div class="project-visual attendance-visual">
-                  <div class="dash-top">
-                    <span></span><span></span><span></span>
+              <article class="project-card card-1" data-tilt>
+                <a
+                  href="https://student-attendance-management-system-1-kiso.onrender.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-visual-link"
+                  aria-label="Open Student Attendance Monitoring System in new tab"
+                >
+                  <div class="project-visual attendance-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=85&auto=format&fit=crop"
+                      alt="Student Attendance Monitoring System dashboard"
+                      class="project-img"
+                      loading="lazy"
+                    />
+                    <div class="project-img-overlay"></div>
+                    <span class="visual-hover-badge">Launch Demo ↗</span>
                   </div>
-                  <div class="dash-grid">
-                    <div class="dash-panel wide">
-                      <strong>92%</strong>
-                      <small>Attendance</small>
-                    </div>
-                    <div class="dash-panel">Reports</div>
-                    <div class="dash-panel">Students</div>
-                    <div class="dash-panel chart">
-                      <i style="height: 35%"></i>
-                      <i style="height: 60%"></i>
-                      <i style="height: 48%"></i>
-                      <i style="height: 82%"></i>
-                    </div>
-                  </div>
-                </div>
+                </a>
                 <div class="project-details">
                   <span class="project-type">Full Stack Project</span>
                   <h3>Student Attendance Monitoring System</h3>
@@ -247,31 +303,49 @@
                     and reporting system.
                   </p>
                   <div class="meta-line">
-                    <strong>Technologies:</strong> HTML, JavaScript, CSS, MySQL
-                    ,Springboot
+                    <strong>Technologies:</strong> HTML, JavaScript, CSS, MySQL,
+                    Springboot
                   </div>
                   <div class="feature-tags">
-                    <span>Dashboard</span><span>Reports</span
+                    <span>Face Recognition</span><span>Analytics</span
+                    ><span>Dashboard</span><span>Reports</span
                     ><span>Records</span>
+                  </div>
+                  <div class="project-action-row">
+                    <a
+                      href="https://student-attendance-management-system-1-kiso.onrender.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-project"
+                    >
+                      Live Demo <span aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
 
-              <article class="project-card card-2">
-                <div class="project-visual terminal-visual">
-                  <span class="terminal-bar"
-                    >Smart-Banking-Management-System</span
-                  >
-                  <p>&gt; Balance Inquiry</p>
-                  <p>&gt; Withdraw Cash</p>
-                  <p>&gt; Deposit Amount</p>
-                  <p>&gt; Statement system</p>
-                  <p>&gt; Amount transaction</p>
-                  <p>&gt; Account Management</p>
-                </div>
+              <article class="project-card card-2" data-tilt>
+                <a
+                  href="https://praveenm190106.github.io/Smart-Banking-Management-System/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-visual-link"
+                  aria-label="Open Smart Banking Management System in new tab"
+                >
+                  <div class="project-visual banking-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&q=85&auto=format&fit=crop"
+                      alt="Smart Banking Management System dashboard"
+                      class="project-img"
+                      loading="lazy"
+                    />
+                    <div class="project-img-overlay"></div>
+                    <span class="visual-hover-badge">Launch Demo ↗</span>
+                  </div>
+                </a>
                 <div class="project-details">
                   <span class="project-type"
-                    >Java Console and springboot Application</span
+                    >Java Console &amp; Springboot Application</span
                   >
                   <h3>Smart-Banking-Management-System</h3>
                   <p>
@@ -280,22 +354,43 @@
                     and transaction.
                   </p>
                   <div class="meta-line">
-                    <strong>Technologies:</strong> Springboot,Java,MySQL.
+                    <strong>Technologies:</strong> Springboot, Java, MySQL.
                   </div>
                   <div class="feature-tags">
-                    <span>Transactions</span><span>Menu Flow</span
+                    <span>Finance</span><span>Cards</span
+                    ><span>Transactions</span><span>Menu Flow</span
                     ><span>Logic</span>
+                  </div>
+                  <div class="project-action-row">
+                    <a
+                      href="https://praveenm190106.github.io/Smart-Banking-Management-System/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-project"
+                    >
+                      Live Demo <span aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
 
-              <article class="project-card card-3">
-                <div class="project-visual fitness-visual">
-                  <div class="fitness-hero">FITNESS STUDIO</div>
-                  <div class="fitness-row">
-                    <span>Programs</span><span>Trainers</span><span>Plans</span>
+              <article class="project-card card-3" data-tilt>
+                <a
+                  href="#"
+                  class="project-visual-link project-placeholder-link"
+                  aria-label="Fitness Studio Website placeholder link"
+                >
+                  <div class="project-visual fitness-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=85&auto=format&fit=crop"
+                      alt="Fitness Studio Website preview"
+                      class="project-img"
+                      loading="lazy"
+                    />
+                    <div class="project-img-overlay"></div>
+                    <span class="visual-hover-badge">Coming Soon</span>
                   </div>
-                </div>
+                </a>
                 <div class="project-details">
                   <span class="project-type">Frontend Project</span>
                   <h3>Fitness Studio Website</h3>
@@ -304,42 +399,66 @@
                     trainers, memberships, and workout programs.
                   </p>
                   <div class="meta-line">
-                    <strong>Technologies:</strong> HTML, CSS ,JS
+                    <strong>Technologies:</strong> HTML, CSS, JS
                   </div>
                   <div class="feature-tags">
-                    <span>Responsive</span><span>Services</span
-                    ><span>Memberships</span>
+                    <span>Gym &amp; Workout</span><span>Trainers</span
+                    ><span>Healthy Lifestyle</span><span>Memberships</span>
+                  </div>
+                  <div class="project-action-row">
+                    <a
+                      href="#"
+                      class="btn btn-project btn-disabled project-placeholder-link"
+                    >
+                      Live Demo (Coming Soon) <span aria-hidden="true">🔒</span>
+                    </a>
                   </div>
                 </div>
               </article>
 
-              <article class="project-card card-4">
-                <div class="project-visual terminal-visual">
-                  <span class="terminal-bar">AI_career_guidence</span>
-                  <p>&gt; User authentication</p>
-                  <p>&gt; ADD skill and certification</p>
-                  <p>&gt; view & Delete option</p>
-                  <p>&gt; Ask for career advice with OpenAI</p>
-                  <p>&gt; AI-powered recommendations</p>
-                  <p>&gt; AI-assisted career planning</p>
-                </div>
+              <article class="project-card card-4" data-tilt>
+                <a
+                  href="https://praveenm190106.github.io/AI-Powered-Career-Guidance-and-Skill-Recommendation-System/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-visual-link"
+                  aria-label="Open AI Powered Career Guidance System in new tab"
+                >
+                  <div class="project-visual ai-visual">
+                    <img
+                      src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&q=85&auto=format&fit=crop"
+                      alt="AI Powered Career Guidance System dashboard"
+                      class="project-img"
+                      loading="lazy"
+                    />
+                    <div class="project-img-overlay"></div>
+                    <span class="visual-hover-badge">Launch Demo ↗</span>
+                  </div>
+                </a>
                 <div class="project-details">
                   <span class="project-type"
                     >Java Console using AI Application</span
                   >
                   <h3>AI_Career_Guidance</h3>
-                  <p>
-                    A java console and backend based application.It provides
-                    user authentication, skill and certification management,
-                    career advice using OpenAI, and AI-powered recommendations.
-                  </p>
+                  <p>A java console and backend based application..</p>
                   <div class="meta-line">
-                    <strong>Technologies:</strong> JDBC,Java,MySQL,GeminiOpenAI
-                    API.
+                    <strong>Technologies:</strong> JDBC, Java, MySQL,
+                    Gemini/OpenAI API.
                   </div>
                   <div class="feature-tags">
-                    <span>User Authentication</span><span>Menu Flow</span
-                    ><span>Logic</span>
+                    <span>Resume Analysis</span><span>Skills Analytics</span
+                    ><span>Career Dashboard</span><span>AI Recommendations</span
+                    ><span>User Authentication</span>
+                  </div>
+                  <div class="project-action-row">
+                    <a
+                      href="https://praveenm190106.github.io/AI-Powered-Career-Guidance-and-Skill-Recommendation-System/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-project"
+                    >
+                      Live Demo <span aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
@@ -408,37 +527,102 @@
 
       <section id="contact" class="section contact-section">
         <div class="container contact-content fade-up">
-          <p class="eyebrow">Contact</p>
-          <h2 class="thirukkural">
-            <span>தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்</span>
-            <span>மெய்வருத்தக் கூலி தரும்</span>
-          </h2>
-          <p class="section-text">
-            Every great website begins with a single line of code. Consistent
-            effort and continuous learning turn ideas into meaningful
-            experiences.
-          </p>
+          <div class="contact-card-wrap">
+            <div class="contact-card-bg" aria-hidden="true"></div>
 
-          <div class="socials">
-            <a href="https://www.linkedin.com/in/praveenm076" target="_blank"
-              >LinkedIn</a
+            <div class="status-badge">
+              <span class="status-dot"></span> Available for Engineering Roles
+            </div>
+
+            <p class="eyebrow">Contact &amp; Philosophy</p>
+
+            <!-- Redesigned Glassmorphic Thirukkural Showcase Card -->
+            <div class="thirukkural-card-container fade-up">
+              <div class="thirukkural-glow-bg" aria-hidden="true"></div>
+              <div class="thirukkural-card">
+                <span class="quote-mark quote-left" aria-hidden="true">“</span>
+                <div class="thirukkural-badge">
+                  <span class="badge-dot"></span> திருக்குறள் 619 | Thirukkural 619
+                </div>
+                <blockquote class="thirukkural-text">
+                  <div class="kural-line kural-line-1">தெய்வத்தான் ஆகா தெனினும்</div>
+                  <div class="kural-line kural-line-2"><span class="highlight-word">முயற்சிதன்</span> மெய்வருத்தக்</div>
+                  <div class="kural-line kural-line-3"><span class="highlight-word">கூலி தரும்</span></div>
+                </blockquote>
+                <p class="thirukkural-meaning">
+                  "Even if divine power seems unattainable, honest effort and continuous hard work yield their sure reward."
+                </p>
+                <span class="quote-mark quote-right" aria-hidden="true">”</span>
+              </div>
+            </div>
+
+            <p class="section-text">
+              Every great website begins with a single line of code. Consistent
+              effort and continuous learning turn ideas into meaningful
+              experiences.
+            </p>
+
+            <div class="socials">
+              <a
+                href="https://www.linkedin.com/in/praveenm076"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <span class="social-icon">in</span> LinkedIn
+              </a>
+              <a
+                href="https://github.com/PraveenM190106"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <span class="social-icon">gh</span> GitHub
+              </a>
+              <a
+                href="https://www.codechef.com/users/chunk_bug_97"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <span class="social-icon">cc</span> CodeChef
+              </a>
+              <a
+                href="https://leetcode.com/u/711523BEC076/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+              >
+                <span class="social-icon">lc</span> LeetCode
+              </a>
+            </div>
+
+            <div
+              class="whatsapp-card"
+              id="whatsappCopyBtn"
+              title="Click to copy WhatsApp number"
             >
-            <a href="https://github.com/PraveenM190106" target="_blank"
-              >GitHub</a
-            >
-            <a
-              href="https://www.codechef.com/users/chunk_bug_97"
-              target="_blank"
-              >CodeChef</a
-            >
-            <a href="https://leetcode.com/u/711523BEC076/" target="_blank"
-              >LeetCode</a
-            >
+              <div class="whatsapp-inner">
+                <span class="whatsapp-badge">💬 Direct Chat</span>
+                <span class="whatsapp-number">WhatsApp : +91 9677463432</span>
+                <span class="copy-toast" id="copyToast">Copied!</span>
+              </div>
+            </div>
           </div>
-
-          <p class="whatsapp">WhatsApp : +91 9677463432</p>
         </div>
       </section>
     </main>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+      <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+        <path class="circle-bg" d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        <path class="circle-progress" d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+      </svg>
+      <span class="arrow-up">↑</span>
+    </button>
+
+    <script src="effects.js"></script>
   </body>
 </html>
+
