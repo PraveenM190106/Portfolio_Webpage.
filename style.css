@@ -1980,6 +1980,66 @@ a {
 }
 
 /* Enhanced Responsive Media Queries */
+
+/* Small Laptop & Tablet Layout Adjustments (max-width: 1023px) */
+@media (max-width: 1023px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-title {
+    max-width: 100%;
+  }
+
+  .hero-subtitle {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-highlights {
+    justify-content: center;
+  }
+
+  .profile-stage {
+    margin-top: 10px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-image-wrap {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .about-cards {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+/* Tablet & Mobile Nav (max-width: 900px) */
 @media (max-width: 900px) {
   .site-header {
     min-height: 68px;
@@ -1997,6 +2057,8 @@ a {
     top: 68px;
     left: 0;
     right: 0;
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
     background: rgba(6, 6, 15, 0.95);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
@@ -2025,7 +2087,7 @@ a {
 
   .section {
     min-height: auto;
-    padding: 100px 0 60px;
+    padding: 96px 0 56px;
   }
 
   .project-gallery {
@@ -2046,6 +2108,7 @@ a {
     transform: none !important;
     opacity: 1 !important;
     width: 100%;
+    box-sizing: border-box;
     filter: none !important;
     display: flex;
     flex-direction: column;
@@ -2072,38 +2135,35 @@ a {
   }
 }
 
-/* Mobile Specific Responsive Thirukkural Layout */
-@media (max-width: 600px) {
-  .thirukkural-card {
-    padding: 32px 20px;
+/* Tablet Layout (max-width: 768px) */
+@media (max-width: 768px) {
+  .container {
+    width: min(1140px, calc(100% - 32px));
   }
 
-  .thirukkural-text {
-    gap: 12px;
+  .section {
+    padding: 88px 0 48px;
   }
 
-  .kural-line {
-    font-size: clamp(1.05rem, 4.8vw, 1.4rem);
-    white-space: nowrap;
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
   }
 
-  .quote-mark {
-    display: none;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-title {
-    font-size: 2.1rem;
+  .profile-info-card {
+    right: 50%;
+    transform: translate(50%, 20px) scale(0.94);
+    width: min(290px, 85vw);
   }
 
-  .btn {
-    padding: 12px 22px;
-    font-size: 0.9rem;
+  .profile-orbit:hover .profile-info-card {
+    transform: translate(50%, 0) scale(1);
   }
 
   .socials {
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
     width: 100%;
   }
 
@@ -2111,7 +2171,168 @@ a {
     width: 100%;
     justify-content: center;
   }
+
+  .thirukkural-card-container {
+    margin: 32px auto 40px;
+    width: 100%;
+  }
 }
+
+/* Mobile Layout (max-width: 600px) */
+@media (max-width: 600px) {
+  .section {
+    padding: 80px 0 40px;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 7.5vw, 2.7rem);
+  }
+
+  .thirukkural-card {
+    padding: 28px 16px;
+  }
+
+  .thirukkural-text {
+    gap: 10px;
+    width: 100%;
+  }
+
+  .kural-line {
+    font-size: clamp(1rem, 4.5vw, 1.35rem);
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .project-visual {
+    min-height: 200px;
+    height: 200px;
+  }
+
+  .project-img {
+    min-height: 200px;
+  }
+
+  .project-details h3 {
+    font-size: clamp(1.4rem, 5vw, 1.7rem);
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .meta-line {
+    font-size: 0.9rem;
+    overflow-wrap: break-word;
+  }
+
+  .whatsapp-inner {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 20px;
+  }
+
+  .whatsapp-number {
+    font-size: 0.88rem;
+    overflow-wrap: break-word;
+    word-break: break-all;
+  }
+}
+
+/* Small Mobile Layout (max-width: 480px) */
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .hero-title {
+    font-size: clamp(1.7rem, 7.2vw, 2.2rem);
+  }
+
+  .hero-subtitle,
+  .section-text {
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .socials {
+    grid-template-columns: 1fr;
+  }
+
+  .project-action-row {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-project {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Extra Small Mobile Layout (max-width: 360px) */
+@media (max-width: 360px) {
+  .site-header {
+    padding: 0 12px;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .hero-title {
+    font-size: 1.55rem;
+  }
+
+  .profile-orbit {
+    width: min(270px, 88vw);
+  }
+
+  .profile-img {
+    width: 175px;
+    height: 175px;
+  }
+
+  .kural-line {
+    font-size: 0.92rem;
+  }
+
+  .btn {
+    padding: 12px 18px;
+    font-size: 0.86rem;
+  }
+
+  .feature-tags span {
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+}
+
 
 
 
